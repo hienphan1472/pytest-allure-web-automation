@@ -23,3 +23,6 @@ Make sure you have allure installed (or install by running: brew install allure)
 - https://realpython.com/pipenv-guide/#pipenv-introduction
 - https://pipenv-fork.readthedocs.io/en/latest/basics.html
 - https://docs.pytest.org/en/latest/contents.html
+## Credentials
+
+The test account password is read from the `TEST_ACCOUNT_PASSWORD` environment variable. The Gmail token saved to `tests/resources/gmail/token.pickle` is git-ignored. Never commit a real `credentials.json`.
