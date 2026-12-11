@@ -109,3 +109,7 @@ allure
 
 # IDE
 .idea
+# Secrets: Gmail OAuth token (credentials.json is a tracked placeholder; do not commit a real one)
+tests/resources/gmail/token.pickle
+*.pickle
+.env

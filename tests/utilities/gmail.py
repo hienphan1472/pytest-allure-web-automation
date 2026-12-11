@@ -41,7 +41,7 @@ def service():
                     __credentials_file, SCOPES)
                 creds = flow.run_local_server()
             # Save the credentials for the next run
-            with open('token.pickle', 'wb') as token:
+            with open(__token_file, 'wb') as token:
                 pickle.dump(creds, token)
 
         __service = build('gmail', 'v1', credentials=creds, cache_discovery=False)
